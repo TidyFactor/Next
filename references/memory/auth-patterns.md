@@ -1,5 +1,7 @@
 # Auth Patterns
 
+<!-- last-verified: 2026-12-22 -->
+
 Operational patterns for the `auth` command. Templates, not narrative.
 
 ## Membership model (all role models sit on top of this)

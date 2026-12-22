@@ -1,5 +1,7 @@
 # Memory: safe-optimizations-catalog
 
+<!-- last-verified: 2026-12-22 -->
+
 Classification taxonomy for all performance optimizations. Used by `../workflows/apply-safe-perf.md` to determine what the agent can apply directly, what requires developer approval, and what is permanently forbidden from automated application.
 
 ---

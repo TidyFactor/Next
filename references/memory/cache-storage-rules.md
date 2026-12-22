@@ -1,5 +1,7 @@
 # Memory: cache-storage-rules
 
+<!-- last-verified: 2026-12-22 -->
+
 Operational reference for cache scope analysis, watch boundary auditing, and the strict separation of Git hygiene from development tooling hygiene. Used in Phases 7, 8, and 9 of `../workflows/audit-dev-perf.md`.
 
 ---

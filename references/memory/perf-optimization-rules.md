@@ -1,5 +1,7 @@
 # Memory: perf-optimization-rules
 
+<!-- last-verified: 2026-12-22 -->
+
 Operational anchors for the Development Performance & Resource Optimization Engine. Pure diagnostic criteria, scoring rubric, causality models, and priority thresholds. No narrative.
 
 ---

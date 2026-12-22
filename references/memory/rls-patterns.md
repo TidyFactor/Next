@@ -1,5 +1,7 @@
 # RLS Pattern Library
 
+<!-- last-verified: 2026-12-22 -->
+
 Operational patterns for the `rls` command. Templates, not narrative.
 
 ## Pattern 1 — Standard tenant-scoped table

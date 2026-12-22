@@ -1,5 +1,7 @@
 # Memory: client-server-boundaries
 
+<!-- last-verified: 2026-12-22 -->
+
 Operational reference for Client Bundle Composition Analysis and Server/Client boundary detection in Next.js App Router projects. Used during Phase 5 of `../workflows/audit-dev-perf.md`. Findings are classified only — never automatically converted.
 
 ---
