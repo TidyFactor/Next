@@ -5,6 +5,7 @@ Measures execution time over N runs, calculates median, and tests variance again
 """
 
 import os
+import shlex
 import sys
 import json
 import time
@@ -24,10 +25,11 @@ def run_benchmark(command, runs=3, is_cold=False, project_root="."):
 
         start_time = time.perf_counter()
         try:
+            cmd_args = command if isinstance(command, list) else shlex.split(command, posix=(os.name != "nt"))
             proc = subprocess.run(
-                command,
+                cmd_args,
                 cwd=root,
-                shell=True,
+                shell=False,
                 capture_output=True,
                 text=True
             )
