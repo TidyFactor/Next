@@ -1,5 +1,7 @@
 # Memory: dependency-optimization
 
+<!-- last-verified: 2026-12-22 -->
+
 Operational reference for dependency graph analysis, transitive dependency evaluation, and module surface assessment. Used during Phase 3 of `../workflows/audit-dev-perf.md`.
 
 ---

@@ -1,5 +1,7 @@
 # tidyfactor-next — Canonical Spec
 
+<!-- last-verified: 2026-12-22 -->
+
 Read once per session before dispatching any command. This is the rule set every
 command below enforces. Do not silently deviate from it — if a task seems to
 require deviation, surface that to the user explicitly before proceeding.
